@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-11-28T22:10:16+00:00",
+ "updated_at": "2026-11-29T05:10:27+00:00",
  "questions": [
+  {
+   "post_id": 46621,
+   "question": "Which film will win the \u00c9toile d\u2019Or at the 2026 Marrakech International Film Festival?",
+   "type": "Multiple choice",
+   "resolution": "House of the Wind",
+   "our_forecast": "Ben\u2019imana 19% / Chronicles from the Siege 2% / House of the Wind 15% / A Day in the Life of Jo 11% / Congo Boy 10% / Sad Girlz 7% / The World Before 5% / Our Share of Sand 5% / Marie Madeleine 4% / Other outcome 22%",
+   "peer_score": 52.59284361723005,
+   "resolved_on": "2026-11-29"
+  },
   {
    "post_id": 46470,
    "question": "Will Berkshire Hathaway increase its holdings of Alphabet stock in its Q3 2026 13F filing?",
