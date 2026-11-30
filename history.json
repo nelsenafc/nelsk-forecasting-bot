@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T16:10:48+00:00",
+ "updated_at": "2026-11-30T23:11:01+00:00",
  "questions": [
   {
    "post_id": 46621,
@@ -648,6 +648,15 @@
    "our_forecast": "median 19.7 [80% range 12.7 to 27.2]",
    "peer_score": 27.468778971688142,
    "resolved_on": "2026-11-25"
+  },
+  {
+   "post_id": 46279,
+   "question": "How will the Agit Kabayel vs. Nelson Hysa fight end on November 28, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Kabayel wins by KO/TKO/stoppage in rounds 1\u20133",
+   "our_forecast": "Kabayel wins by KO/TKO/stoppage in rounds 1\u20133 25% / Kabayel wins by KO/TKO/stoppage in rounds 4\u20136 28% / Kabayel wins by KO/TKO/stoppage in rounds 7\u201312 18% / Kabayel wins by decision or technical decision 14% / Other outcome 15%",
+   "peer_score": 26.419956870522693,
+   "resolved_on": "2026-11-30"
   },
   {
    "post_id": 46278,
