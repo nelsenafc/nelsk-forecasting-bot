@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-01T12:10:53+00:00",
+ "updated_at": "2026-12-01T19:10:52+00:00",
  "questions": [
+  {
+   "post_id": 46770,
+   "question": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
+   "type": "Multiple choice",
+   "resolution": "Chuck Schumer",
+   "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
+   "peer_score": 14.685406184079966,
+   "resolved_on": "2026-12-01"
+  },
   {
    "post_id": 46621,
    "question": "Which film will win the \u00c9toile d\u2019Or at the 2026 Marrakech International Film Festival?",
@@ -18,6 +27,15 @@
    "our_forecast": "49%",
    "peer_score": 15.215566244210773,
    "resolved_on": "2026-11-19"
+  },
+  {
+   "post_id": 46466,
+   "question": "What will the PNC 2026 Christmas Price Index (12 Days of Christmas) be in USD?",
+   "type": "Numeric",
+   "resolution": 52983.24,
+   "our_forecast": "median 5.38e+04 [80% range 5.2e+04 to 5.672e+04]",
+   "peer_score": 7.702581427132559,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 46353,
@@ -72,6 +90,15 @@
    "our_forecast": "78%",
    "peer_score": 17.611217433812485,
    "resolved_on": "2026-11-19"
+  },
+  {
+   "post_id": 46337,
+   "question": "How many Swiss regions will be classified as \"Extremely Dry\" according to the Swiss drought platform on December 1, 2026?",
+   "type": "Count",
+   "resolution": 1.5,
+   "our_forecast": "median 8.67 [80% range 2.04 to 19.3]",
+   "peer_score": -18.70312207717146,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 46427,
@@ -648,6 +675,15 @@
    "our_forecast": "median 19.7 [80% range 12.7 to 27.2]",
    "peer_score": 27.468778971688142,
    "resolved_on": "2026-11-25"
+  },
+  {
+   "post_id": 46282,
+   "question": "What will be the Caldara\u2013Iacoviello Geopolitical Risk Index for November 2026?",
+   "type": "Numeric",
+   "resolution": 119.04,
+   "our_forecast": "median 160.2 [80% range 113.4 to 278.1]",
+   "peer_score": 18.34076055927738,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 46279,
@@ -1404,6 +1440,15 @@
    "our_forecast": "median 6.54 [80% range 3.3 to 13.7]",
    "peer_score": 14.646647431526747,
    "resolved_on": "2026-10-30"
+  },
+  {
+   "post_id": 45964,
+   "question": "How many US circuit court judges will be confirmed during November 2026?",
+   "type": "Multiple choice",
+   "resolution": "2",
+   "our_forecast": "0 32% / 1 29% / 2 28% / 3 8% / 4 2% / 5+ 1%",
+   "peer_score": 27.52258873164566,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 45963,
