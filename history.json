@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T19:10:52+00:00",
+ "updated_at": "2026-12-02T02:10:40+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -29,12 +29,30 @@
    "resolved_on": "2026-11-19"
   },
   {
+   "post_id": 46469,
+   "question": "How many Falcon 9 or Falcon Heavy orbital launches will SpaceX have in the second half of November 2026?",
+   "type": "Multiple choice",
+   "resolution": "Five or Six",
+   "our_forecast": "Two or fewer 10% / Three or Four 40% / Five or Six 40% / Seven or more 11%",
+   "peer_score": 17.906004192964026,
+   "resolved_on": "2026-12-01"
+  },
+  {
    "post_id": 46466,
    "question": "What will the PNC 2026 Christmas Price Index (12 Days of Christmas) be in USD?",
    "type": "Numeric",
    "resolution": 52983.24,
    "our_forecast": "median 5.38e+04 [80% range 5.2e+04 to 5.672e+04]",
    "peer_score": 7.702581427132559,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46465,
+   "question": "How many miles driven autonomously will Tesla Robotaxi have driven as of December 1, 2026?",
+   "type": "Numeric",
+   "resolution": 6.587,
+   "our_forecast": "median 7.14 [80% range 5.88 to 9.06]",
+   "peer_score": -6.186787042312862,
    "resolved_on": "2026-12-01"
   },
   {
@@ -65,6 +83,15 @@
    "resolved_on": "2026-11-27"
   },
   {
+   "post_id": 46336,
+   "question": "What year-over-year change in US Cyber Monday online spending will Adobe report for 2026?",
+   "type": "Numeric",
+   "resolution": 9.474,
+   "our_forecast": "median 6.39 [80% range 3.41 to 9.25]",
+   "peer_score": 7.944306388169673,
+   "resolved_on": "2026-12-01"
+  },
+  {
    "post_id": 46450,
    "question": "When will Anthropic be publicly traded?",
    "type": "Multiple choice",
@@ -72,6 +99,15 @@
    "our_forecast": "Before November 18 6% / November 18, 19 or 20 41% / November 23, 24, or 25 24% / After Nov 25 & before Dec 1 7% / Not before December 23%",
    "peer_score": 6.672388227706732,
    "resolved_on": "2026-11-19"
+  },
+  {
+   "post_id": 46449,
+   "question": "How much US online spending will Adobe report for Cyber Monday 2026?",
+   "type": "Count",
+   "resolution": 15.6,
+   "our_forecast": "median 15.2 [80% range 14.6 to 15.8]",
+   "peer_score": 4.470376526385767,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 46335,
@@ -83,6 +119,24 @@
    "resolved_on": "2026-11-23"
   },
   {
+   "post_id": 46345,
+   "question": "What will be New England's spark spread on December 1, 2026?",
+   "type": "Numeric",
+   "resolution": 24.7,
+   "our_forecast": "median 33.9 [80% range 14.2 to 55.5]",
+   "peer_score": -11.04288441441208,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46429,
+   "question": "Will the U.S. and Iran return to war before December 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "51%",
+   "peer_score": -3.1932569942340976,
+   "resolved_on": "2026-12-01"
+  },
+  {
    "post_id": 46428,
    "question": "Will Loudoun County pause final approvals for new Data Centers and Substations before December 16, 2026?",
    "type": "Binary",
@@ -90,6 +144,42 @@
    "our_forecast": "78%",
    "peer_score": 17.611217433812485,
    "resolved_on": "2026-11-19"
+  },
+  {
+   "post_id": 46343,
+   "question": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on December 1, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Anthropic",
+   "our_forecast": "Anthropic 49% / Google 39% / OpenAI 5% / xAI 2% / Meta 4% / Other 2%",
+   "peer_score": 12.29975525492619,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46342,
+   "question": "What will be the Paraguay River level at Asunci\u00f3n on December 1, 2026?",
+   "type": "Numeric",
+   "resolution": 3.96,
+   "our_forecast": "median 2.38 [80% range 2.2 to 3.67]",
+   "peer_score": 0.40264441971163173,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46341,
+   "question": "What will be the highest intraday value of the VVIX for the two-week period through November 27, 2026?",
+   "type": "Multiple choice",
+   "resolution": "\u2265120",
+   "our_forecast": "Below 90 7% / \u226590 and <100 26% / \u2265100 and <110 32% / \u2265110 and <120 21% / \u2265120 14%",
+   "peer_score": -19.552581453100135,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46338,
+   "question": "What will be the nationwide wastewater detection category of RSV on December 1, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Low",
+   "our_forecast": "High 16% / Medium 26% / Low 56% / Other 2%",
+   "peer_score": 43.47708719928585,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 46337,
@@ -659,6 +749,15 @@
    "resolved_on": "2026-11-25"
   },
   {
+   "post_id": 46285,
+   "question": "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in November 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "27%",
+   "peer_score": 15.221550094006389,
+   "resolved_on": "2026-12-01"
+  },
+  {
    "post_id": 46284,
    "question": "What will be the largest difference in margin among swing seats in the 2026 United States Senate election?",
    "type": "Numeric",
@@ -683,6 +782,15 @@
    "resolution": 119.04,
    "our_forecast": "median 160.2 [80% range 113.4 to 278.1]",
    "peer_score": 18.34076055927738,
+   "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46281,
+   "question": "What will be the nationwide wastewater detection category of enterovirus D68 on December 1, 2026?",
+   "type": "Multiple choice",
+   "resolution": "High",
+   "our_forecast": "High 12% / Medium 20% / Low 64% / Other 4%",
+   "peer_score": -50.636185167637954,
    "resolved_on": "2026-12-01"
   },
   {
@@ -1440,6 +1548,15 @@
    "our_forecast": "median 6.54 [80% range 3.3 to 13.7]",
    "peer_score": 14.646647431526747,
    "resolved_on": "2026-10-30"
+  },
+  {
+   "post_id": 45965,
+   "question": "How many named storms will there be in the 2026 Atlantic Hurricane Season?",
+   "type": "Count",
+   "resolution": 10.0,
+   "our_forecast": "median 10 [80% range 8.69 to 12.1]",
+   "peer_score": 20.070303878372698,
+   "resolved_on": "2026-12-01"
   },
   {
    "post_id": 45964,
