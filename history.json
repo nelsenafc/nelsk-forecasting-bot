@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T09:13:12+00:00",
+ "updated_at": "2026-12-02T16:09:42+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -146,6 +146,15 @@
    "resolved_on": "2026-11-19"
   },
   {
+   "post_id": 46344,
+   "question": "Where will the USS Theodore Roosevelt be on December 1, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Arabian Sea",
+   "our_forecast": "Pacific & Southeast Asian seas 6% / Indian Ocean outside CENTCOM 9% / Arabian Sea 55% / Gulf of Oman & other CENTCOM 27% / Any other outcome 3%",
+   "peer_score": 29.102402607567733,
+   "resolved_on": "2026-12-02"
+  },
+  {
    "post_id": 46343,
    "question": "Which AI lab will have the top-scoring model on the Arena \"Creative Writing\" leaderboard on December 1, 2026?",
    "type": "Multiple choice",
@@ -171,6 +180,15 @@
    "our_forecast": "Below 90 7% / \u226590 and <100 26% / \u2265100 and <110 32% / \u2265110 and <120 21% / \u2265120 14%",
    "peer_score": -19.552581453100135,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46340,
+   "question": "What will be Lake Mead\u2019s elevation at the end of November 2026?",
+   "type": "Numeric",
+   "resolution": 1041.35,
+   "our_forecast": "median 1039 [80% range 1037 to 1040]",
+   "peer_score": -39.83254744043325,
+   "resolved_on": "2026-12-02"
   },
   {
    "post_id": 46338,
@@ -749,6 +767,15 @@
    "resolved_on": "2026-11-25"
   },
   {
+   "post_id": 46286,
+   "question": "Will November 2026 be the warmest November on record, according to Copernicus?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "66%",
+   "peer_score": 22.326732227468927,
+   "resolved_on": "2026-12-02"
+  },
+  {
    "post_id": 46285,
    "question": "Will any of these AI companies (Lovable, DeepSeek, or Perplexity) have a funding round in November 2026?",
    "type": "Binary",
@@ -810,6 +837,15 @@
    "our_forecast": "FDA Approval 25% / New complete response letter 58% / Neither occurs before November 23, 2026 17%",
    "peer_score": 16.11954151386635,
    "resolved_on": "2026-11-23"
+  },
+  {
+   "post_id": 46202,
+   "question": "How many EU member states will the AI Act National Implementation tracker classify as having clear market surveillance and notifying authorities on December 1, 2026?",
+   "type": "Multiple choice",
+   "resolution": "\u22649",
+   "our_forecast": "\u22649 60% / 10 or 11 11% / 12 or 13 16% / 14 or 15 9% / >15 4%",
+   "peer_score": 100.34275736319032,
+   "resolved_on": "2026-12-02"
   },
   {
    "post_id": 46182,
@@ -1397,6 +1433,15 @@
    "resolved_on": "2026-10-29"
   },
   {
+   "post_id": 46064,
+   "question": "Will Rodrigo Duterte\u2019s trial at the ICC open before December 1, 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "80%",
+   "peer_score": 1.1176468720549853,
+   "resolved_on": "2026-12-02"
+  },
+  {
    "post_id": 46131,
    "question": "Will the openai/math repository's history log show more than three total withdrawn manuscripts as of October 29, 2026?",
    "type": "Binary",
@@ -1422,6 +1467,15 @@
    "our_forecast": "median 8.76 [80% range 7.74 to 10.4]",
    "peer_score": -62.1266601275647,
    "resolved_on": "2026-10-29"
+  },
+  {
+   "post_id": 46063,
+   "question": "What will be the total number of people killed in US strikes on alleged drug boats as of December 1, 2026?",
+   "type": "Count",
+   "resolution": 249.0,
+   "our_forecast": "median 254.3 [80% range 240 to 280.3]",
+   "peer_score": 7.65017964632755,
+   "resolved_on": "2026-12-02"
   },
   {
    "post_id": 46128,
@@ -1467,6 +1521,15 @@
    "our_forecast": "median 3.3 [80% range 1.86 to 4.69]",
    "peer_score": 8.828763840282791,
    "resolved_on": "2026-10-29"
+  },
+  {
+   "post_id": 46062,
+   "question": "What will be the largest number of Chinese aircraft violating Taiwan's air defense identification zone (ADIZ) in a single day during November 2026?",
+   "type": "Count",
+   "resolution": 31.0,
+   "our_forecast": "median 25.9 [80% range 16.8 to 45.5]",
+   "peer_score": 18.2510769867981,
+   "resolved_on": "2026-12-02"
   },
   {
    "post_id": 46060,
