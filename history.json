@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T13:09:39+00:00",
+ "updated_at": "2026-12-03T20:09:33+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -9,6 +9,24 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46623,
+   "question": "What will Salesforce report for GAAP diluted EPS for Q3 FY2027?",
+   "type": "Count",
+   "resolution": 2.47,
+   "our_forecast": "median 2.04 [80% range 1.7 to 3.13]",
+   "peer_score": 15.376910639631216,
+   "resolved_on": "2026-12-03"
+  },
+  {
+   "post_id": 46622,
+   "question": "What will the first reported revenues after October 2026 be for Snowflake?",
+   "type": "Multiple choice",
+   "resolution": ">1,725 mil. & \u22641,785 mil.",
+   "our_forecast": "1,615 million or less 3% / >1,615 mil. & <1,670 mil. 19% / \u22651,670 mil. & \u22641,725 mil. 50% / >1,725 mil. & \u22641,785 mil. 25% / >1,785 mil. 4%",
+   "peer_score": 31.595909412499886,
+   "resolved_on": "2026-12-03"
   },
   {
    "post_id": 46621,
