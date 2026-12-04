@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T20:09:33+00:00",
+ "updated_at": "2026-12-04T03:13:24+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -135,6 +135,15 @@
    "our_forecast": "71%",
    "peer_score": 15.234423756310175,
    "resolved_on": "2026-11-23"
+  },
+  {
+   "post_id": 46346,
+   "question": "What color will the 2027 Pantone Color of the Year be?",
+   "type": "Multiple choice",
+   "resolution": "Cyan",
+   "our_forecast": "Blue 17% / Cyan 8% / Yellow 10% / Green 21% / Red 8% / Gray 2% / Purple 13% / Pink 8% / Brown 4% / Black 2% / Orange 5% / White 2%",
+   "peer_score": 10.743070235179331,
+   "resolved_on": "2026-12-03"
   },
   {
    "post_id": 46345,
