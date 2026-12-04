@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T10:11:32+00:00",
+ "updated_at": "2026-12-04T17:10:05+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -36,6 +36,24 @@
    "our_forecast": "Ben\u2019imana 19% / Chronicles from the Siege 2% / House of the Wind 15% / A Day in the Life of Jo 11% / Congo Boy 10% / Sad Girlz 7% / The World Before 5% / Our Share of Sand 5% / Marie Madeleine 4% / Other outcome 22%",
    "peer_score": 52.59284361723005,
    "resolved_on": "2026-11-29"
+  },
+  {
+   "post_id": 46552,
+   "question": "Will Jensen Huang deliver the keynote at Nvidia GTC Washington, D.C. before December 4, 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "5%",
+   "peer_score": 38.08278133200087,
+   "resolved_on": "2026-12-04"
+  },
+  {
+   "post_id": 46496,
+   "question": "How many jobs will the U.S. economy add in November 2026?",
+   "type": "Count",
+   "resolution": -6000.0,
+   "our_forecast": "median 9.234e+04 [80% range -5726 to 1.705e+05]",
+   "peer_score": 5.350312827130169,
+   "resolved_on": "2026-12-04"
   },
   {
    "post_id": 46470,
