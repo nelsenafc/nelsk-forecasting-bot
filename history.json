@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T13:22:40+00:00",
+ "updated_at": "2026-12-05T20:09:57+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -72,6 +72,15 @@
    "our_forecast": "Two or fewer 10% / Three or Four 40% / Five or Six 40% / Seven or more 11%",
    "peer_score": 17.906004192964026,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46467,
+   "question": "How many French departments will VigiEau show at the \"Crise\" drought level on December 4, 2026?",
+   "type": "Count",
+   "resolution": 14.0,
+   "our_forecast": "median 30 [80% range 16.2 to 42]",
+   "peer_score": -36.50846729718855,
+   "resolved_on": "2026-12-05"
   },
   {
    "post_id": 46466,
