@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T10:10:13+00:00",
+ "updated_at": "2026-12-06T17:10:13+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -54,6 +54,15 @@
    "our_forecast": "median 9.234e+04 [80% range -5726 to 1.705e+05]",
    "peer_score": 5.350312827130169,
    "resolved_on": "2026-12-04"
+  },
+  {
+   "post_id": 46471,
+   "question": "What will the September-November 2026 El Ni\u00f1o index be?",
+   "type": "Count",
+   "resolution": 2.15,
+   "our_forecast": "median 2.21 [80% range 2.1 to 2.35]",
+   "peer_score": 40.60529678163754,
+   "resolved_on": "2026-12-06"
   },
   {
    "post_id": 46470,
@@ -891,6 +900,15 @@
    "our_forecast": "FDA Approval 25% / New complete response letter 58% / Neither occurs before November 23, 2026 17%",
    "peer_score": 16.11954151386635,
    "resolved_on": "2026-11-23"
+  },
+  {
+   "post_id": 46203,
+   "question": "How many mass shootings will the U.S. experience in November 2026?",
+   "type": "Count",
+   "resolution": 46.0,
+   "our_forecast": "median 35.3 [80% range 24.7 to 47.9]",
+   "peer_score": 26.843307204409058,
+   "resolved_on": "2026-12-06"
   },
   {
    "post_id": 46202,
