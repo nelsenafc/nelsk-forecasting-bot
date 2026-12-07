@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T17:10:13+00:00",
+ "updated_at": "2026-12-07T00:12:34+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -56,6 +56,15 @@
    "resolved_on": "2026-12-04"
   },
   {
+   "post_id": 46472,
+   "question": "How many world records will be set at the 2026 World Aquatics Swimming Championships?",
+   "type": "Count",
+   "resolution": 30.5,
+   "our_forecast": "median 15.6 [80% range 6.38 to 27.8]",
+   "peer_score": 33.77103472878031,
+   "resolved_on": "2026-12-06"
+  },
+  {
    "post_id": 46471,
    "question": "What will the September-November 2026 El Ni\u00f1o index be?",
    "type": "Count",
@@ -81,6 +90,15 @@
    "our_forecast": "Two or fewer 10% / Three or Four 40% / Five or Six 40% / Seven or more 11%",
    "peer_score": 17.906004192964026,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46468,
+   "question": "What will Adama Barrow\u2019s margin be over his highest vote-getting opponent in the 2026 Gambian presidential election?",
+   "type": "Multiple choice",
+   "resolution": ">0 to 10 points",
+   "our_forecast": "0 points or less 19% / >0 to 10 points 30% / >10 points and <20 points 30% / 20 points or more 19% / Other result 2%",
+   "peer_score": 17.537820829270277,
+   "resolved_on": "2026-12-06"
   },
   {
    "post_id": 46467,
