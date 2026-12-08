@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T21:10:31+00:00",
+ "updated_at": "2026-12-08T04:10:22+00:00",
  "questions": [
   {
    "post_id": 46770,
@@ -1701,6 +1701,15 @@
    "our_forecast": "median 6.54 [80% range 3.3 to 13.7]",
    "peer_score": 14.646647431526747,
    "resolved_on": "2026-10-30"
+  },
+  {
+   "post_id": 45966,
+   "question": "How many different drivers will win a Grand Prix in the 2026 F1 season?",
+   "type": "Multiple choice",
+   "resolution": "6",
+   "our_forecast": "5 1% / 6 75% / 7 21% / 8 2% / 9+ 1%",
+   "peer_score": 53.325144491814065,
+   "resolved_on": "2026-12-07"
   },
   {
    "post_id": 45965,
