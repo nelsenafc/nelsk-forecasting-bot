@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-08T18:09:56+00:00",
+ "updated_at": "2026-12-09T01:10:20+00:00",
  "questions": [
+  {
+   "post_id": 46813,
+   "question": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
+   "type": "Multiple choice",
+   "resolution": "3",
+   "our_forecast": "0 2% / 1 3% / 2 13% / 3 30% / 4 34% / 5 16% / 6 2%",
+   "peer_score": 8.281225912241961,
+   "resolved_on": "2026-12-08"
+  },
   {
    "post_id": 46770,
    "question": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
