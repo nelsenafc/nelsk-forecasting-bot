@@ -1,6 +1,24 @@
 {
- "updated_at": "2026-12-11T16:10:57+00:00",
+ "updated_at": "2026-12-11T23:11:16+00:00",
  "questions": [
+  {
+   "post_id": 46804,
+   "question": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
+   "type": "Multiple choice",
+   "resolution": "7",
+   "our_forecast": "not recorded",
+   "peer_score": 28.526622213021437,
+   "resolved_on": "2026-12-11"
+  },
+  {
+   "post_id": 46814,
+   "question": "How many FOMC members will vote against the monetary policy action announced on December 9, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Zero",
+   "our_forecast": "Zero 61% / One 20% / Two 12% / Three 4% / Four or more 3%",
+   "peer_score": 39.530044648233755,
+   "resolved_on": "2026-12-11"
+  },
   {
    "post_id": 46813,
    "question": "How many by-elections will the Liberal Party of Canada win on December 7, 2026?",
@@ -11,6 +29,15 @@
    "resolved_on": "2026-12-08"
   },
   {
+   "post_id": 46769,
+   "question": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "70%",
+   "peer_score": 59.89082111432984,
+   "resolved_on": "2026-12-11"
+  },
+  {
    "post_id": 46770,
    "question": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
    "type": "Multiple choice",
@@ -18,6 +45,15 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46626,
+   "question": "How many votes of no confidence will Thai PM Anutin Charnvirakul receive?",
+   "type": "Multiple choice",
+   "resolution": "145-148",
+   "our_forecast": "140 or fewer 18% / 141-144 30% / 145-148 32% / 149-154 14% / 155 or more 7%",
+   "peer_score": 11.867841789536184,
+   "resolved_on": "2026-12-11"
   },
   {
    "post_id": 46623,
@@ -180,6 +216,15 @@
    "our_forecast": "Before November 18 6% / November 18, 19 or 20 41% / November 23, 24, or 25 24% / After Nov 25 & before Dec 1 7% / Not before December 23%",
    "peer_score": 6.672388227706732,
    "resolved_on": "2026-11-19"
+  },
+  {
+   "post_id": 46348,
+   "question": "Will the French government invoke Article 49.3 on the 2027 finance bill (PLF 2027) before December 18, 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "36%",
+   "peer_score": -16.294154814002955,
+   "resolved_on": "2026-12-11"
   },
   {
    "post_id": 46449,
@@ -1676,6 +1721,15 @@
    "resolved_on": "2026-11-03"
   },
   {
+   "post_id": 46042,
+   "question": "How many executions will be carried out in the US in 2026?",
+   "type": "Multiple choice",
+   "resolution": "More than 41",
+   "our_forecast": "Fewer than 39 60% / 39 18% / 40 12% / 41 6% / More than 41 4%",
+   "peer_score": -59.07719198804119,
+   "resolved_on": "2026-12-11"
+  },
+  {
    "post_id": 46095,
    "question": "Will the Trump administration or a GOP state governor deploy armed officers or troops to a polling or early voting site in 2026?",
    "type": "Binary",
@@ -1710,6 +1764,15 @@
    "our_forecast": "median 6.54 [80% range 3.3 to 13.7]",
    "peer_score": 14.646647431526747,
    "resolved_on": "2026-10-30"
+  },
+  {
+   "post_id": 45967,
+   "question": "Which month will have the highest officially reported TSMC consolidated net revenue among September, October, and November 2026?",
+   "type": "Multiple choice",
+   "resolution": "October 2026",
+   "our_forecast": "September 2026 16% / October 2026 57% / November 2026 27%",
+   "peer_score": 20.00660736309347,
+   "resolved_on": "2026-12-11"
   },
   {
    "post_id": 45966,
