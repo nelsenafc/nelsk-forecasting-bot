@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T19:10:52+00:00",
+ "updated_at": "2026-12-13T02:10:58+00:00",
  "questions": [
   {
    "post_id": 46804,
@@ -9,6 +9,15 @@
    "our_forecast": "not recorded",
    "peer_score": 28.526622213021437,
    "resolved_on": "2026-12-11"
+  },
+  {
+   "post_id": 46803,
+   "question": "Who will win the 2026 NBA Cup?",
+   "type": "Multiple choice",
+   "resolution": "Boston Celtics",
+   "our_forecast": "Boston Celtics 16% / Dallas Mavericks 2% / Minnesota Timberwolves 2% / Orlando Magic 2% / Philadelphia 76ers 2% / San Antonio Spurs 44% / Another team 33%",
+   "peer_score": 9.189166146448075,
+   "resolved_on": "2026-12-12"
   },
   {
    "post_id": 46814,
