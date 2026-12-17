@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T21:14:11+00:00",
+ "updated_at": "2026-12-17T04:10:59+00:00",
  "questions": [
   {
    "post_id": 46942,
@@ -1647,6 +1647,15 @@
    "our_forecast": "median 2.61 [80% range 0.731 to 4.68]",
    "peer_score": 12.655976238765941,
    "resolved_on": "2026-10-30"
+  },
+  {
+   "post_id": 46065,
+   "question": "Will the U.S. Supreme Court grant certiorari in Nathan v. Alamo Heights Independent School District before January 1, 2027?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "11%",
+   "peer_score": 16.37982092940359,
+   "resolved_on": "2026-12-16"
   },
   {
    "post_id": 46135,
