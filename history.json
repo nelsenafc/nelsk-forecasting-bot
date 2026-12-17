@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T11:10:38+00:00",
+ "updated_at": "2026-12-17T18:12:26+00:00",
  "questions": [
   {
    "post_id": 46942,
@@ -9,6 +9,24 @@
    "our_forecast": "71%",
    "peer_score": 26.091294184181894,
    "resolved_on": "2026-12-16"
+  },
+  {
+   "post_id": 46938,
+   "question": "Will the EU formally adopt a 22nd package of sanctions against Russia before January 1, 2027?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "80%",
+   "peer_score": 14.162270861299833,
+   "resolved_on": "2026-12-17"
+  },
+  {
+   "post_id": 46936,
+   "question": "Will the 2026 G20 Miami summit result in a leaders' declaration adopted by consensus before December 20, 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "53%",
+   "peer_score": -28.629311890553957,
+   "resolved_on": "2026-12-17"
   },
   {
    "post_id": 46934,
@@ -162,6 +180,15 @@
    "our_forecast": "median 9.234e+04 [80% range -5726 to 1.705e+05]",
    "peer_score": 5.350312827130169,
    "resolved_on": "2026-12-04"
+  },
+  {
+   "post_id": 46473,
+   "question": "How many Bank of England MPC members will vote to raise Bank Rate at the December 17, 2026 meeting?",
+   "type": "Count",
+   "resolution": 4.0,
+   "our_forecast": "median 3.46 [80% range 1.68 to 7.4]",
+   "peer_score": 39.882614960935676,
+   "resolved_on": "2026-12-17"
   },
   {
    "post_id": 46472,
