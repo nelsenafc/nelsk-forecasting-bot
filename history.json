@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T08:10:19+00:00",
+ "updated_at": "2026-12-18T15:11:11+00:00",
  "questions": [
   {
    "post_id": 46942,
@@ -171,6 +171,15 @@
    "our_forecast": "median 9.99 [80% range 7.38 to 13]",
    "peer_score": 14.748765024672629,
    "resolved_on": "2026-12-14"
+  },
+  {
+   "post_id": 46474,
+   "question": "How many Japanese prefectures will report 10.00 or more influenza cases per sentinel site in the Ministry of Health, Labour and Welfare's Week 50 2026 report?",
+   "type": "Count",
+   "resolution": 40.5,
+   "our_forecast": "median 36.8 [80% range 20 to 40.5]",
+   "peer_score": 59.0846924278853,
+   "resolved_on": "2026-12-18"
   },
   {
    "post_id": 46496,
