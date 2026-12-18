@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T15:11:11+00:00",
+ "updated_at": "2026-12-18T22:11:19+00:00",
  "questions": [
   {
    "post_id": 46942,
@@ -27,6 +27,15 @@
    "our_forecast": "53%",
    "peer_score": -28.629311890553957,
    "resolved_on": "2026-12-17"
+  },
+  {
+   "post_id": 46935,
+   "question": "What will NIKE report as its GAAP diluted earnings per share for Q2 FY2027?",
+   "type": "Count",
+   "resolution": 0.37,
+   "our_forecast": "median 0.368 [80% range 0.236 to 0.507]",
+   "peer_score": 20.733874972299237,
+   "resolved_on": "2026-12-18"
   },
   {
    "post_id": 46934,
@@ -108,6 +117,15 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46754,
+   "question": "What will Micron Technology\u2019s GAAP operating income be for fiscal Q1 2027?",
+   "type": "Numeric",
+   "resolution": 52763000000.0,
+   "our_forecast": "median 5.122e+10 [80% range 4.78e+10 to 5.449e+10]",
+   "peer_score": 12.526095832584492,
+   "resolved_on": "2026-12-18"
   },
   {
    "post_id": 46626,
