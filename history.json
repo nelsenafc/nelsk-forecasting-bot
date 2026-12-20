@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T09:11:04+00:00",
+ "updated_at": "2026-12-20T16:11:00+00:00",
  "questions": [
   {
    "post_id": 47041,
@@ -477,6 +477,15 @@
    "our_forecast": "median 8.67 [80% range 2.04 to 19.3]",
    "peer_score": -18.70312207717146,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46274,
+   "question": "What will Grand Theft Auto VI's PS5 Metascore be on December 20, 2026?",
+   "type": "Count",
+   "resolution": 98.0,
+   "our_forecast": "median 96.5 [80% range 92.6 to 98.3]",
+   "peer_score": 35.17394525614163,
+   "resolved_on": "2026-12-20"
   },
   {
    "post_id": 46427,
