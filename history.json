@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-19T19:11:27+00:00",
+ "updated_at": "2026-12-20T02:11:34+00:00",
  "questions": [
+  {
+   "post_id": 47041,
+   "question": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
+   "type": "Multiple choice",
+   "resolution": "30 years or more, short of life",
+   "our_forecast": "Life imprisonment 24% / 30 years or more, short of life 48% / 25 years to under 30 years 22% / Under 25 years 2% / No sentence 3%",
+   "peer_score": 20.22978390874868,
+   "resolved_on": "2026-12-19"
+  },
   {
    "post_id": 46942,
    "question": "Will the UK Maritime Trade Operations recent incidents portal record at least 4 ship attacks in the vicinity of Iran in the second complete week of December 2026?",
