@@ -1,6 +1,15 @@
 {
- "updated_at": "2026-12-21T12:10:40+00:00",
+ "updated_at": "2026-12-21T19:11:24+00:00",
  "questions": [
+  {
+   "post_id": 47042,
+   "question": "What will Turkey's Consumer Confidence Index be for December 2026?",
+   "type": "Count",
+   "resolution": 85.6,
+   "our_forecast": "median 87.7 [80% range 84.6 to 90.5]",
+   "peer_score": -6.029280371604408,
+   "resolved_on": "2026-12-21"
+  },
   {
    "post_id": 47041,
    "question": "What federal sentence will Luigi Mangione receive before January 7, 2027?",
@@ -9,6 +18,15 @@
    "our_forecast": "Life imprisonment 24% / 30 years or more, short of life 48% / 25 years to under 30 years 22% / Under 25 years 2% / No sentence 3%",
    "peer_score": 20.22978390874868,
    "resolved_on": "2026-12-19"
+  },
+  {
+   "post_id": 46946,
+   "question": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "not recorded",
+   "peer_score": 35.40219518498234,
+   "resolved_on": "2026-12-21"
   },
   {
    "post_id": 46942,
@@ -56,6 +74,15 @@
    "resolved_on": "2026-12-15"
   },
   {
+   "post_id": 46829,
+   "question": "Which will occur next in the FDA\u2019s review of Camurus\u2019s CAM2029 for acromegaly before January 1, 2027?",
+   "type": "Multiple choice",
+   "resolution": "New complete response letter",
+   "our_forecast": "FDA Approval 26% / New complete response letter 32% / Neither occurs before January 1, 2027 41%",
+   "peer_score": 43.87538813762237,
+   "resolved_on": "2026-12-21"
+  },
+  {
    "post_id": 46804,
    "question": "How many awards will Grand Theft Auto VI win at The Game Awards 2026?",
    "type": "Multiple choice",
@@ -72,6 +99,24 @@
    "our_forecast": "Boston Celtics 16% / Dallas Mavericks 2% / Minnesota Timberwolves 2% / Orlando Magic 2% / Philadelphia 76ers 2% / San Antonio Spurs 44% / Another team 33%",
    "peer_score": 9.189166146448075,
    "resolved_on": "2026-12-12"
+  },
+  {
+   "post_id": 46819,
+   "question": "What will be the average air quality index in Delhi on December 20, 2026?",
+   "type": "Numeric",
+   "resolution": 370.0,
+   "our_forecast": "median 349.6 [80% range 237.7 to 469.4]",
+   "peer_score": 14.054250611913584,
+   "resolved_on": "2026-12-21"
+  },
+  {
+   "post_id": 46914,
+   "question": "What will be the ending value of the ICE BofA US High Yield Option-Adjusted Spread for these biweekly periods of Q4 2026? (Dec 7 - Dec 18 (wider range))",
+   "type": "Count",
+   "resolution": 3.65,
+   "our_forecast": "median 3.49 [80% range 3.13 to 3.96]",
+   "peer_score": 12.05619607116623,
+   "resolved_on": "2026-12-21"
   },
   {
    "post_id": 46816,
