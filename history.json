@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T16:10:57+00:00",
+ "updated_at": "2026-12-22T23:10:14+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -74,6 +74,15 @@
    "resolved_on": "2026-12-15"
   },
   {
+   "post_id": 46831,
+   "question": "Will Anthropic's share price fall below $65 before December 22, 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "5%",
+   "peer_score": 10.612835105496039,
+   "resolved_on": "2026-12-22"
+  },
+  {
    "post_id": 46829,
    "question": "Which will occur next in the FDA\u2019s review of Camurus\u2019s CAM2029 for acromegaly before January 1, 2027?",
    "type": "Multiple choice",
@@ -108,6 +117,24 @@
    "our_forecast": "median 349.6 [80% range 237.7 to 469.4]",
    "peer_score": 14.054250611913584,
    "resolved_on": "2026-12-21"
+  },
+  {
+   "post_id": 46818,
+   "question": "What will the first reported earnings per share after November 2026 be for Micron?",
+   "type": "Multiple choice",
+   "resolution": ">$41.00 and <$43.00",
+   "our_forecast": "\u2264$37.00 10% / >$37.00 and <$39.00 47% / \u2265$39.00 and \u2264$41.00 33% / >$41.00 and <$43.00 8% / \u2265$43.00 2%",
+   "peer_score": -20.295008392905476,
+   "resolved_on": "2026-12-22"
+  },
+  {
+   "post_id": 46817,
+   "question": "Will the price of regular unleaded gas in the U.S. fall below $3.40 a gallon before Christmas 2026, according to AAA?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "43%",
+   "peer_score": -8.507547668424085,
+   "resolved_on": "2026-12-22"
   },
   {
    "post_id": 46914,
@@ -180,6 +207,15 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46755,
+   "question": "How much will Dune: Part Three gross domestically during its opening weekend?",
+   "type": "Numeric",
+   "resolution": 78001145.0,
+   "our_forecast": "median 1.003e+08 [80% range 7.421e+07 to 1.322e+08]",
+   "peer_score": -2.282086781161816,
+   "resolved_on": "2026-12-22"
   },
   {
    "post_id": 46754,
