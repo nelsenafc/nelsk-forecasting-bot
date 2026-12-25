@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T14:09:27+00:00",
+ "updated_at": "2026-12-25T21:09:51+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -45,6 +45,15 @@
    "our_forecast": "Science data resumed 19% / Usable engineering data restored 76% / No usable engineering or science data 6%",
    "peer_score": -2.4075881637586565,
    "resolved_on": "2026-12-24"
+  },
+  {
+   "post_id": 46943,
+   "question": "What percentage of the contiguous United States will have snow cover on Christmas Day 2026?",
+   "type": "Numeric",
+   "resolution": 25.2,
+   "our_forecast": "median 21.1 [80% range 11.7 to 37.3]",
+   "peer_score": 1.687757439385881,
+   "resolved_on": "2026-12-25"
   },
   {
    "post_id": 46942,
