@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-24T17:09:46+00:00",
+ "updated_at": "2026-12-25T00:09:59+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -20,6 +20,15 @@
    "resolved_on": "2026-12-19"
   },
   {
+   "post_id": 46966,
+   "question": "Will Tesla deliver a production Cybercab to an external retail customer before January 1, 2027?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "75%",
+   "peer_score": 21.22919139967053,
+   "resolved_on": "2026-12-24"
+  },
+  {
    "post_id": 46946,
    "question": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
    "type": "Binary",
@@ -27,6 +36,15 @@
    "our_forecast": "not recorded",
    "peer_score": 35.40219518498234,
    "resolved_on": "2026-12-21"
+  },
+  {
+   "post_id": 46944,
+   "question": "What will be Voyager 1's data-return status as of December 23, 2026?",
+   "type": "Multiple choice",
+   "resolution": "Science data resumed",
+   "our_forecast": "Science data resumed 19% / Usable engineering data restored 76% / No usable engineering or science data 6%",
+   "peer_score": -2.4075881637586565,
+   "resolved_on": "2026-12-24"
   },
   {
    "post_id": 46942,
@@ -54,6 +72,15 @@
    "our_forecast": "80%",
    "peer_score": 14.162270861299833,
    "resolved_on": "2026-12-17"
+  },
+  {
+   "post_id": 46937,
+   "question": "What will Lake Okeechobee's daily stage (feet, NGVD29) be on December 21, 2026, according to the USACE Jacksonville District?",
+   "type": "Numeric",
+   "resolution": 16.11,
+   "our_forecast": "median 15.9 [80% range 15.7 to 16.3]",
+   "peer_score": 65.22610871184172,
+   "resolved_on": "2026-12-24"
   },
   {
    "post_id": 46936,
@@ -99,6 +126,15 @@
    "our_forecast": "FDA Approval 26% / New complete response letter 32% / Neither occurs before January 1, 2027 41%",
    "peer_score": 43.87538813762237,
    "resolved_on": "2026-12-21"
+  },
+  {
+   "post_id": 46825,
+   "question": "Will the US and China extend their trade truce before 2027?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "59%",
+   "peer_score": 7.5293639233289245,
+   "resolved_on": "2026-12-24"
   },
   {
    "post_id": 46804,
