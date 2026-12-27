@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-27T15:10:02+00:00",
+ "updated_at": "2026-12-27T22:09:38+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -261,6 +261,15 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46757,
+   "question": "Who will have the #1 lab rank on Arena AI's overall Text Arena leaderboard on December 27, 2026?",
+   "type": "Multiple choice",
+   "resolution": "OpenAI",
+   "our_forecast": "Google (incl. Google DeepMind) 74% / Anthropic 16% / Meta 3% / OpenAI 4% / xAI 2% / Someone else 2%",
+   "peer_score": -65.18590750747704,
+   "resolved_on": "2026-12-27"
   },
   {
    "post_id": 46755,
@@ -1179,6 +1188,15 @@
    "our_forecast": "median 911.3 [80% range 823.1 to 987.7]",
    "peer_score": -6.750142590515788,
    "resolved_on": "2026-11-12"
+  },
+  {
+   "post_id": 46290,
+   "question": "In which decade will the 2026 UK Christmas number one have been originally released?",
+   "type": "Multiple choice",
+   "resolution": "1980s",
+   "our_forecast": "1960s or Earlier 2% / 1970s 2% / 1980s 44% / 1990s 4% / 2000s 2% / 2010s 2% / 2020s 43%",
+   "peer_score": 44.689062672468765,
+   "resolved_on": "2026-12-27"
   },
   {
    "post_id": 46289,
