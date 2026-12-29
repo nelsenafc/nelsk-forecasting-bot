@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T16:09:23+00:00",
+ "updated_at": "2026-12-29T23:09:44+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -47,6 +47,15 @@
    "resolved_on": "2026-12-24"
   },
   {
+   "post_id": 46929,
+   "question": "What first round vote share will Radomir Sai\u010di\u0107 win in the 2026 Serbian presidential election?",
+   "type": "Numeric",
+   "resolution": 80.0,
+   "our_forecast": "median 80 [80% range 68.5 to 80]",
+   "peer_score": 81.70041379564964,
+   "resolved_on": "2026-12-29"
+  },
+  {
    "post_id": 46946,
    "question": "Will South Korea export more than US$75 billion in goods in the first 20 days of December 2026?",
    "type": "Binary",
@@ -54,6 +63,15 @@
    "our_forecast": "not recorded",
    "peer_score": 35.40219518498234,
    "resolved_on": "2026-12-21"
+  },
+  {
+   "post_id": 46945,
+   "question": "Will US Christmas air travel in 2026 set a new record?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "19%",
+   "peer_score": 25.508338301659084,
+   "resolved_on": "2026-12-29"
   },
   {
    "post_id": 46944,
@@ -162,6 +180,15 @@
    "our_forecast": "59%",
    "peer_score": 7.5293639233289245,
    "resolved_on": "2026-12-24"
+  },
+  {
+   "post_id": 46821,
+   "question": "Will the UN General Assembly appoint a successor to Ant\u00f3nio Guterres before December 29, 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "49%",
+   "peer_score": -6.351568786282842,
+   "resolved_on": "2026-12-29"
   },
   {
    "post_id": 46804,
@@ -290,6 +317,15 @@
    "resolved_on": "2026-12-27"
   },
   {
+   "post_id": 46756,
+   "question": "Which of these companies will have the highest rank among their group on CompaniesMarketCap on December 28, 2026?",
+   "type": "Multiple choice",
+   "resolution": "SpaceX",
+   "our_forecast": "SpaceX 60% / Meta Platforms 22% / Tesla 13% / Anthropic 2% / Berkshire Hathaway 2%",
+   "peer_score": 78.45768147233194,
+   "resolved_on": "2026-12-29"
+  },
+  {
    "post_id": 46755,
    "question": "How much will Dune: Part Three gross domestically during its opening weekend?",
    "type": "Numeric",
@@ -369,6 +405,15 @@
    "our_forecast": "median 9.99 [80% range 7.38 to 13]",
    "peer_score": 14.748765024672629,
    "resolved_on": "2026-12-14"
+  },
+  {
+   "post_id": 46475,
+   "question": "Will the most viewed English Wikipedia article during the week of December 20-26, 2026 be an individual human?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "15%",
+   "peer_score": -25.351425093051702,
+   "resolved_on": "2026-12-29"
   },
   {
    "post_id": 46474,
@@ -495,6 +540,15 @@
    "our_forecast": "93%",
    "peer_score": 5.147705531011345,
    "resolved_on": "2026-11-27"
+  },
+  {
+   "post_id": 46350,
+   "question": "How many vehicles will the Texas DMV automated-vehicle registry have listed for Tesla on December 29, 2026?",
+   "type": "Numeric",
+   "resolution": 2862.0,
+   "our_forecast": "median 1989 [80% range 1381 to 3201]",
+   "peer_score": 8.679404799549554,
+   "resolved_on": "2026-12-29"
   },
   {
    "post_id": 46336,
