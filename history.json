@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-29T23:09:44+00:00",
+ "updated_at": "2026-12-30T06:09:19+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -1260,6 +1260,15 @@
    "our_forecast": "median 911.3 [80% range 823.1 to 987.7]",
    "peer_score": -6.750142590515788,
    "resolved_on": "2026-11-12"
+  },
+  {
+   "post_id": 46291,
+   "question": "What will be the average price of diesel in the lower Atlantic U.S. on December 28, 2026?",
+   "type": "Numeric",
+   "resolution": 4.641,
+   "our_forecast": "median 5.71 [80% range 4.85 to 6.58]",
+   "peer_score": 0.909629245976208,
+   "resolved_on": "2026-12-30"
   },
   {
    "post_id": 46290,
