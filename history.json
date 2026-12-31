@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T10:09:21+00:00",
+ "updated_at": "2026-12-31T17:08:49+00:00",
  "questions": [
   {
    "post_id": 47042,
@@ -180,6 +180,24 @@
    "our_forecast": "59%",
    "peer_score": 7.5293639233289245,
    "resolved_on": "2026-12-24"
+  },
+  {
+   "post_id": 46823,
+   "question": "What will be the Italian 10Y Bond Yield on December 30, 2026?",
+   "type": "Numeric",
+   "resolution": 4.374,
+   "our_forecast": "median 4.23 [80% range 3.94 to 4.54]",
+   "peer_score": 4.277457905013337,
+   "resolved_on": "2026-12-31"
+  },
+  {
+   "post_id": 46822,
+   "question": "Will the median of AfD's most recent 5 national polls in the INSA Sonntagsfrage be at least 29% on December 29, 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "15%",
+   "peer_score": -19.18459083251369,
+   "resolved_on": "2026-12-31"
   },
   {
    "post_id": 46821,
@@ -405,6 +423,15 @@
    "our_forecast": "median 9.99 [80% range 7.38 to 13]",
    "peer_score": 14.748765024672629,
    "resolved_on": "2026-12-14"
+  },
+  {
+   "post_id": 46476,
+   "question": "How many views will the top Netflix release receive in 2026 Christmas week?",
+   "type": "Numeric",
+   "resolution": 20900000.0,
+   "our_forecast": "median 3.49e+07 [80% range 2.214e+07 to 5.714e+07]",
+   "peer_score": -7.087854090766952,
+   "resolved_on": "2026-12-31"
   },
   {
    "post_id": 46475,
