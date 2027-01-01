@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T14:07:46+00:00",
+ "updated_at": "2027-01-01T21:08:07+00:00",
  "questions": [
   {
    "post_id": 47043,
@@ -36,6 +36,15 @@
    "our_forecast": "95%",
    "peer_score": 49.557897225272804,
    "resolved_on": "2026-12-28"
+  },
+  {
+   "post_id": 46950,
+   "question": "What percentage of AI Gateway requests will DeepSeek have on December 30, 2026 according to Vercel?",
+   "type": "Count",
+   "resolution": 15.8,
+   "our_forecast": "median 13.2 [80% range 10.2 to 16.9]",
+   "peer_score": -5.942050651460579,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46930,
@@ -126,6 +135,15 @@
    "our_forecast": "median 83.3 [80% range 80.5 to 86.7]",
    "peer_score": 20.617327981121235,
    "resolved_on": "2026-12-24"
+  },
+  {
+   "post_id": 46939,
+   "question": "Will the French Parliament pass the 2027 national budget by vote before 2027?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "5%",
+   "peer_score": 6.763138831358924,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46938,
@@ -326,6 +344,15 @@
    "resolved_on": "2026-12-08"
   },
   {
+   "post_id": 46275,
+   "question": "How many inches of snow will fall in Central Park in December 2026?",
+   "type": "Count",
+   "resolution": 0.0,
+   "our_forecast": "median 0.933 [80% range -0.0176 to 8.05]",
+   "peer_score": 39.45579627036328,
+   "resolved_on": "2027-01-01"
+  },
+  {
    "post_id": 46769,
    "question": "Will the Fed raise its median projection for the year-end 2027 federal funds rate above 4.3% before December 10, 2026?",
    "type": "Binary",
@@ -333,6 +360,15 @@
    "our_forecast": "70%",
    "peer_score": 59.89082111432984,
    "resolved_on": "2026-12-11"
+  },
+  {
+   "post_id": 46766,
+   "question": "What will Donald Trump's net approval be on December 31, 2026?",
+   "type": "Count",
+   "resolution": -29.3,
+   "our_forecast": "median -29 [80% range -32.7 to -25.3]",
+   "peer_score": 24.458483789184132,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46772,
@@ -360,6 +396,15 @@
    "our_forecast": "Chuck Schumer 91% / Chris Van Hollen 7% / Other 2%",
    "peer_score": 14.685406184079966,
    "resolved_on": "2026-12-01"
+  },
+  {
+   "post_id": 46759,
+   "question": "What will be the Paraguay River level at Asunci\u00f3n on December 31, 2026?",
+   "type": "Count",
+   "resolution": 4.205,
+   "our_forecast": "median 3.38 [80% range 2.07 to 4.21]",
+   "peer_score": 47.00430408770965,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46757,
@@ -443,6 +488,15 @@
    "resolved_on": "2026-11-29"
   },
   {
+   "post_id": 46479,
+   "question": "Which of these western US cities will have Tesla Robotaxi service on December 31, 2026?",
+   "type": "Multiple choice",
+   "resolution": "In neither city",
+   "our_forecast": "In Phoenix not Las Vegas 28% / In Las Vegas not Phoenix 10% / In both cities 24% / In neither city 38%",
+   "peer_score": -13.499474419718371,
+   "resolved_on": "2027-01-01"
+  },
+  {
    "post_id": 46552,
    "question": "Will Jensen Huang deliver the keynote at Nvidia GTC Washington, D.C. before December 4, 2026?",
    "type": "Binary",
@@ -459,6 +513,24 @@
    "our_forecast": "median -9.55 [80% range -29.3 to 12.5]",
    "peer_score": 6.772155796431909,
    "resolved_on": "2026-12-31"
+  },
+  {
+   "post_id": 46497,
+   "question": "Will criminal or civil immigration charges be brought against Ilhan Omar before 2027?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "18%",
+   "peer_score": 2.0526331254239403,
+   "resolved_on": "2027-01-01"
+  },
+  {
+   "post_id": 46477,
+   "question": "Which of these southern US cities will have Tesla Robotaxi service on December 31, 2026?",
+   "type": "Multiple choice",
+   "resolution": "In neither city",
+   "our_forecast": "In Atlanta not Jacksonville 2% / In Jacksonville not Atlanta 42% / In both cities 4% / In neither city 51%",
+   "peer_score": 1.2016439079007164,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46463,
@@ -1629,6 +1701,15 @@
    "our_forecast": "92%",
    "peer_score": 15.082453618699072,
    "resolved_on": "2026-11-10"
+  },
+  {
+   "post_id": 46184,
+   "question": "What will be the all-time highest close price of NVDA before January 1, 2027?",
+   "type": "Numeric",
+   "resolution": 238.86,
+   "our_forecast": "median 245.3 [80% range 239.1 to 275]",
+   "peer_score": 15.618561575018179,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46196,
