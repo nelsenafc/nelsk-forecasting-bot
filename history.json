@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T00:09:03+00:00",
+ "updated_at": "2027-01-01T07:08:09+00:00",
  "questions": [
   {
    "post_id": 47043,
@@ -261,6 +261,15 @@
    "our_forecast": "\u2264$37.00 10% / >$37.00 and <$39.00 47% / \u2265$39.00 and \u2264$41.00 33% / >$41.00 and <$43.00 8% / \u2265$43.00 2%",
    "peer_score": -20.295008392905476,
    "resolved_on": "2026-12-22"
+  },
+  {
+   "post_id": 46802,
+   "question": "Will Gadi Eisenkot be serving as Prime Minister of Israel on December 31, 2026?",
+   "type": "Binary",
+   "resolution": "yes",
+   "our_forecast": "83%",
+   "peer_score": 28.199510793210532,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46817,
@@ -623,6 +632,15 @@
    "resolved_on": "2026-12-01"
   },
   {
+   "post_id": 46451,
+   "question": "Will Vladimir Putin visit the United States in December 2026?",
+   "type": "Binary",
+   "resolution": "no",
+   "our_forecast": "11%",
+   "peer_score": 21.33871404051905,
+   "resolved_on": "2027-01-01"
+  },
+  {
    "post_id": 46450,
    "question": "When will Anthropic be publicly traded?",
    "type": "Multiple choice",
@@ -810,6 +828,15 @@
    "our_forecast": "13%",
    "peer_score": 9.388341129270627,
    "resolved_on": "2026-11-13"
+  },
+  {
+   "post_id": 46322,
+   "question": "What share of the vote will Vox win in Spain's November 29, 2026 general election?",
+   "type": "Numeric",
+   "resolution": 16.1,
+   "our_forecast": "median 19 [80% range 16.6 to 21.5]",
+   "peer_score": -7.576079428745344,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46424,
@@ -2196,6 +2223,15 @@
    "our_forecast": "median 9.353e+05 [80% range 8.578e+05 to 1e+06]",
    "peer_score": 27.41049516056968,
    "resolved_on": "2026-11-23"
+  },
+  {
+   "post_id": 46044,
+   "question": "How many cultural sites in Ukraine will be damaged as of December 31, 2026, according to UNESCO?",
+   "type": "Count",
+   "resolution": 591.0,
+   "our_forecast": "median 581.8 [80% range 567.1 to 604.9]",
+   "peer_score": 11.833463075479155,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46059,
