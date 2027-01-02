@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T21:08:07+00:00",
+ "updated_at": "2027-01-02T04:07:33+00:00",
  "questions": [
   {
    "post_id": 47043,
@@ -389,6 +389,15 @@
    "resolved_on": "2026-12-22"
   },
   {
+   "post_id": 46763,
+   "question": "How many Swiss regions will be classified as \"Very Dry\" or \"Extremely Dry\" according to the Swiss drought platform on January 1, 2027?",
+   "type": "Count",
+   "resolution": 4.0,
+   "our_forecast": "median 2.33 [80% range -0.00988 to 10.3]",
+   "peer_score": 18.87143953333385,
+   "resolved_on": "2027-01-01"
+  },
+  {
    "post_id": 46770,
    "question": "Who will be elected leader of the Senate Democratic Caucus in the 120th Congress?",
    "type": "Multiple choice",
@@ -441,6 +450,15 @@
    "our_forecast": "median 5.122e+10 [80% range 4.78e+10 to 5.449e+10]",
    "peer_score": 12.526095832584492,
    "resolved_on": "2026-12-18"
+  },
+  {
+   "post_id": 46627,
+   "question": "What will be the nationwide wastewater detection category of rotavirus on January 1, 2027?",
+   "type": "Multiple choice",
+   "resolution": "Medium",
+   "our_forecast": "High 47% / Medium 41% / Low 8% / Other 3%",
+   "peer_score": 7.148409539117569,
+   "resolved_on": "2027-01-01"
   },
   {
    "post_id": 46626,
